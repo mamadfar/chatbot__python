@@ -1,0 +1,30 @@
+[project]
+name = "chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "mamadfar", email = "m.sabah.farhadi@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "dotenv>=0.9.9",
+    "openai>=3.69.1",
+]
+
+[project.scripts]
+chatbot = "chatbot:main"
+
+[[tool.uv.index]]
+name = "klnexus"
+url = "https://nexus.devnet.klm.com/repository/pypi-all/simple/"
+default = true
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.7",
+]
