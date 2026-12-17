@@ -16,11 +16,6 @@ dependencies = [
 [project.scripts]
 chatbot = "chatbot:main"
 
-[[tool.uv.index]]
-name = "klnexus"
-url = "https://nexus.devnet.klm.com/repository/pypi-all/simple/"
-default = true
-
 [build-system]
 requires = ["uv_build>=0.12.24,<0.13.0"]
 build-backend = "uv_build"
